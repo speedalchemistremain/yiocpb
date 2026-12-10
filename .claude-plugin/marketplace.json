@@ -1,0 +1,64 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "coinpaprika-plugins",
+  "owner": {
+    "name": "CoinPaprika & DexPaprika"
+  },
+  "metadata": {
+    "description": "Official Claude plugins from CoinPaprika and DexPaprika: crypto market data, DEX analytics, liquidity pools, tokens, OHLCV, and more. No API key needed to start.",
+    "version": "2.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "dexpaprika",
+      "source": "./plugins/dexpaprika-claude-plugin",
+      "description": "DeFi data across 35 blockchains: DEXes, liquidity pools, tokens, OHLCV, technical indicators, transactions. 20 MCP tools, 4 skills, 1 agent. No API key needed to start.",
+      "version": "2.0.16",
+      "author": {
+        "name": "CoinPaprika & DexPaprika"
+      },
+      "homepage": "https://dexpaprika.com",
+      "repository": "https://github.com/coinpaprika/claude-marketplace",
+      "license": "MIT",
+      "keywords": [
+        "defi",
+        "dex",
+        "liquidity",
+        "pools",
+        "tokens",
+        "blockchain",
+        "cryptocurrency",
+        "trading",
+        "analytics"
+      ],
+      "category": "defi"
+    },
+    {
+      "name": "coinpaprika",
+      "source": "./plugins/coinpaprika-claude-plugin",
+      "description": "Cryptocurrency market data for 12,000+ cryptocurrencies and 350+ exchanges: prices, tickers, OHLCV, contract lookups, tags, search. 30 MCP tools, 1 skill, 1 agent. Free tier, no API key.",
+      "version": "2.0.6",
+      "author": {
+        "name": "CoinPaprika"
+      },
+      "homepage": "https://coinpaprika.com",
+      "repository": "https://github.com/coinpaprika/claude-marketplace",
+      "license": "MIT",
+      "keywords": [
+        "cryptocurrency",
+        "crypto",
+        "market-data",
+        "prices",
+        "coins",
+        "tokens",
+        "blockchain",
+        "bitcoin",
+        "ethereum",
+        "analytics",
+        "trading"
+      ],
+      "category": "cryptocurrency"
+    }
+  ]
+}

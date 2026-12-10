@@ -1,0 +1,14 @@
+{
+  "plugins": {
+    "marketplaces": [
+      {
+        "name": "coinpaprika-plugins",
+        "source": "."
+      }
+    ],
+    "installed": [
+      "coinpaprika@coinpaprika-plugins",
+      "dexpaprika@coinpaprika-plugins"
+    ]
+  }
+}

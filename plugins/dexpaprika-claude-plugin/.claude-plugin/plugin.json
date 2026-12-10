@@ -1,0 +1,39 @@
+{
+  "name": "dexpaprika",
+  "version": "2.0.16",
+  "description": "Access comprehensive DeFi data from DexPaprika: DEXes, liquidity pools, tokens, and trading across 35 blockchains. No API key needed to start.",
+  "author": {
+    "name": "CoinPaprika"
+  },
+  "homepage": "https://dexpaprika.com",
+  "privacyPolicyUrl": "https://dexpaprika.com/privacy-policy",
+  "repository": "https://github.com/coinpaprika/claude-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "defi",
+    "dex",
+    "liquidity",
+    "pools",
+    "tokens",
+    "blockchain",
+    "cryptocurrency",
+    "trading",
+    "analytics",
+    "no-api-key"
+  ],
+  "agents": [
+    "./agents/defi-data-analyst.md"
+  ],
+  "skills": [
+    "./skills/token-security-analyzer",
+    "./skills/technical-analyzer",
+    "./skills/batch-token-price-lookup",
+    "./skills/trending-pools-analyzer"
+  ],
+  "mcpServers": {
+    "dexpaprika": {
+      "type": "http",
+      "url": "https://mcp.dexpaprika.com/streamable-http"
+    }
+  }
+}
